@@ -1,0 +1,5 @@
+# Videos pesados: GitHub no acepta archivos de mas de 100 MB.
+# Si quieres subir un video propio y pesa menos de 100 MB, borra la linea correspondiente.
+anime/**/*.mp4
+anime/**/*.mkv
+anime/**/*.webm
